@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="site-body">
+<header class="site-header container">
+    <h1 class="site-title">mon portfolio</h1>
+    <nav class="main-nav" aria-label="Navigation principale">
+        <ul class="nav-list">
+            <li class="nav-item"><a class="nav-link" href="#home">Accueil</a></li>
+            <li class="nav-item"><a class="nav-link" href="#about">À propos</a></li>
+            <li class="nav-item"><a class="nav-link" href="#work">Projets</a></li>
+            <li class="nav-item"><a class="nav-link" href="#resume">CV</a></li>
+            <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main class="site-main">
+    <section id="work" class="section section--work">
+        <h2 class="section-title">mes projets</h2>
+        <p class="lead">Voici quelques-uns de mes projets récents.</p>
+        <table class="projects-table" border="1">
+            <tr>
+                <th>Projet</th>
+                <th>Description</th>
+            </tr>
+            <tr>
+                <td>Portfolio</td>
+                <td>Site personnel en HTML</td>
+            </tr>
+            <tr>
+                <td>Exercice HTML</td>
+                <td>Projet du checkpoint</td>
+            </tr>
+        </table>
+    </section>
+
+    <section id="home" class="section section--home">
+        <h2 class="section-title">Accueil</h2>
+        <p class="lead">Bienvenue sur mon portfolio en ligne.</p>
+        <video controls class="intro-video" width="320">
+            <source src="video.mp4" type="video/mp4">
+            Votre navigateur ne supporte pas la vidéo.
+        </video>
+    </section>
+
+    <section id="about" class="section section--about">
+        <h2 class="section-title">À propos</h2>
+        <p>Je suis un développeur passionné par la création de sites web.</p>
+        <ol class="skills-list">
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>JavaScript</li>
+        </ol>
+    </section>
+
+    <section id="resume" class="section section--resume">
+        <h2 class="section-title">CV</h2>
+        <p>Mon expérience professionnelle et mes compétences.</p>
+    </section>
+
+    <section id="contact" class="section section--contact">
+       <form class="contact-form">
+            <h2>Contactez-moi</h2>
+            <label>Nom :</label><br>
+            <input type="text" name="nom"><br><br>
+            <label>Email :</label><br>
+            <input type="email" name="email"><br><br>
+            <label>Message :</label><br>
+            <textarea name="message"></textarea><br><br>
+            <button class="btn-primary" type="submit">Envoyer</button>
+        </form>
+    </section>
+</main>
+
+<footer class="site-footer">
+    <p>&copy; 2025 Mon Portfolio</p>
+</footer>
+</body>
+</html>

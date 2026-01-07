@@ -1,0 +1,113 @@
+:root{
+	--accent:#0066cc;
+	--muted:#666;
+	--bg:#f9f9fb;
+}
+
+html,body{
+	height:100%;
+}
+
+body.site-body{
+	font-family: 'Roboto', sans-serif;
+	background:var(--bg);
+	color:#222;
+	line-height:1.5;
+	margin:0;
+	-webkit-font-smoothing:antialiased;
+}
+
+.container{
+	max-width:1100px;
+	margin:0 auto;
+	padding:1rem;
+}
+
+.site-header{
+	display:flex;
+	align-items:center;
+	justify-content:space-between;
+	gap:1rem;
+	background:#fff;
+	border-bottom:1px solid #eee;
+}
+
+.site-title{
+	font-weight:700;
+	text-transform:uppercase;
+	letter-spacing:1px;
+	margin:0;
+}
+
+.main-nav .nav-list{
+	margin:0;
+	padding:0;
+}
+
+.main-nav .nav-list .nav-item{
+	display:inline; /* rendu inline demandé */
+	margin-right:1.25rem;
+}
+
+.nav-link{
+	color:var(--accent);
+	text-decoration:none;
+	font-weight:500;
+}
+
+.nav-link:hover{
+	text-decoration:underline;
+}
+
+.section{
+	background:#fff;
+	margin:1rem auto;
+	padding:1rem;
+	border-radius:6px;
+	box-shadow:0 1px 3px rgba(0,0,0,0.03);
+}
+
+.section-title{
+	margin-top:0;
+}
+
+.lead{
+	color:var(--muted);
+}
+
+.projects-table{
+	width:100%;
+	border-collapse:collapse;
+}
+
+.projects-table th, .projects-table td{
+	padding:0.5rem 0.75rem;
+}
+
+.contact-form input, .contact-form textarea{
+	width:100%;
+	padding:0.5rem;
+	border:1px solid #ddd;
+	border-radius:4px;
+}
+
+.btn-primary{
+	background:var(--accent);
+	color:#fff;
+	border:none;
+	padding:0.6rem 1rem;
+	border-radius:4px;
+	cursor:pointer;
+}
+
+.site-footer{
+	text-align:center;
+	padding:1rem;
+	color:var(--muted);
+}
+
+@media (max-width:600px){
+	.main-nav .nav-list .nav-item{display:block; margin:0.25rem 0}
+	.site-header{flex-direction:column; align-items:flex-start}
+}
+
